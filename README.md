@@ -6,6 +6,7 @@ No game data is included. You need your own copy of each game.
 
 | Game | Based on | Title ID | Version | Status |
 |---|---|---|---|---|
+| [Celeste](Celeste/) | PC (Steam) 1.4.0.0 | `CLST00001` | 1.0 | tested on PSVITA and Vita3K |
 | [DJMAX Ray](DJMAX%20Ray/) | iOS IPA 1.0.11 | `DJMR00001` | 1.0 | tested on PSVITA and Vita3K |
 | [Marvel vs. Capcom 2](Marvel%20VS%20Capcom%202/) | iOS IPA 1.00.00 | `MVSC00001` | 1.2 | tested on PSVITA and Vita3K |
 | [Resident Evil Degeneration](Resident%20Evil%20Degeneration/) | Android APK 1.00.03 | `REDG00001` | 1.0 | tested on PSVITA and Vita3K |
