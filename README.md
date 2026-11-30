@@ -8,6 +8,7 @@ No game data is included. You need your own copy of each game.
 |---|---|---|---|---|
 | [Celeste](Celeste/) | PC (Steam) 1.4.0.0 | `CLST00001` | 1.0 | tested on PSVITA and Vita3K |
 | [DJMAX Ray](DJMAX%20Ray/) | iOS IPA 1.0.11 | `DJMR00001` | 1.0 | tested on PSVITA and Vita3K |
+| [Katana ZERO](Katana%20Zero/) | Android APK 1.0.53 (Netflix) | `KTNZ00001` | 1.0 | tested on PSVITA |
 | [Marvel vs. Capcom 2](Marvel%20VS%20Capcom%202/) | iOS IPA 1.00.00 | `MVSC00001` | 1.2 | tested on PSVITA and Vita3K |
 | [Resident Evil Degeneration](Resident%20Evil%20Degeneration/) | Android APK 1.00.03 | `REDG00001` | 1.0 | tested on PSVITA and Vita3K |
 | [Resident Evil Mercenaries VS](Resident%20Evil%20Mercenaries%20VS/) | iOS IPA 1.10.10 | `REMV00001` | 0.1 | tested on PSVITA and Vita3K |
