@@ -1,0 +1,10 @@
+Devil May Cry 3 Special Edition Vita changelog
+
+v1.10
+- Added DMC3 - Trainer cheats menu (L + R + SELECT).
+- Added Control Type 1 (Switch Freestyle: D-Pad styles + touch corners for weapons, items and map) and Type 2 (Classic) in Options -> Control.
+- Reduced rear touchpad active area (L3) to prevent accidental target switches.
+- Added custom language mod support in ux0:data/dmc3/mods/lang/<language>/.
+
+v1.00
+- Initial release.

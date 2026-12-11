@@ -7,7 +7,7 @@ No game data is included. You need your own copy of each game.
 | Game | Based on | Title ID | Version | Status |
 |---|---|---|---|---|
 | [Celeste](Celeste/) | PC (Steam) 1.4.0.0 | `CLST00001` | 1.0 | tested on PSVITA and Vita3K |
-| [Devil May Cry 3 Special Edition](Devil%20May%20Cry%203/) | PC (Steam) 1.3.0 | `DMCS00003` | 1.0 | tested on PSVITA |
+| [Devil May Cry 3 Special Edition](Devil%20May%20Cry%203/) | PC (Steam) 1.3.0 | `DMCS00003` | 1.10 | tested on PSVITA |
 | [DJMAX Ray](DJMAX%20Ray/) | iOS IPA 1.0.11 | `DJMR00001` | 1.0 | tested on PSVITA and Vita3K |
 | [Katana ZERO](Katana%20Zero/) | Android APK 1.0.53 (Netflix) | `KTNZ00001` | 1.0 | tested on PSVITA |
 | [Marvel vs. Capcom 2](Marvel%20VS%20Capcom%202/) | iOS IPA 1.00.00 | `MVSC00001` | 1.2 | tested on PSVITA and Vita3K |
